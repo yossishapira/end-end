@@ -1,0 +1,122 @@
+/* src/pages/ReportsListPage.css */
+
+.reports-list-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  direction: rtl; /* תמיכה בעברית */
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+/* אזור המסננים */
+.filters-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  align-items: center;
+}
+
+.filters-section input, 
+.filters-section select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+.refresh-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.refresh-btn:hover {
+  background-color: #218838;
+}
+
+/* עיצוב הטבלה */
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.reports-table th, 
+.reports-table td {
+  padding: 15px;
+  text-align: right;
+  border-bottom: 1px solid #eee;
+}
+
+.reports-table th {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+.reports-table tr:hover {
+  background-color: #f1f7ff;
+}
+
+/* צבעים לפי דחיפות */
+.urgency-high {
+  color: #dc3545;
+  font-weight: bold;
+  background-color: #f8d7da;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.urgency-medium {
+  color: #856404;
+  font-weight: bold;
+  background-color: #fff3cd;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.urgency-low {
+  color: #155724;
+  background-color: #d4edda;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* עיצוב כפתור "צפה" בתמונה */
+.view-img-btn {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.view-img-btn:hover {
+  text-decoration: underline;
+}
+
+/* התאמה לניידים */
+@media (max-width: 768px) {
+  .filters-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
